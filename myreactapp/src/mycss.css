@@ -1,0 +1,13 @@
+h3
+{
+    margin-left: 40px;
+}
+.abc{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(205, 214, 232);
+    border: 3px solid black;
+    box-shadow: 0 0 8px rgba(0,0,0,0.4);
+    border-radius: 50%;
+    margin: 10px auto;
+}

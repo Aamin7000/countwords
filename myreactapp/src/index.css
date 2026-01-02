@@ -1,0 +1,146 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  /* color: #646cff; */
+  text-decoration: inherit;
+  color: white;
+  
+}
+a:hover {
+  color: #535bf2;
+}
+
+*{
+  margin: 0;
+}
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+nav{
+  background-color: #535bf2;
+  width: 100vw;
+  margin: 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+section{
+  background-color: #209e42;
+  height: 89vh;
+  margin: 0;
+
+}
+
+footer{
+    width: 100vw;
+    background-color:brown ;
+    text-align: center;
+}
+
+::-webkit-scrollbar{
+  display: none;
+}
+
+.a2{
+  width: 250px;
+  height: 250px;
+  box-shadow: 0 0 8px rgba(0,0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  flex-direction: column;
+  background-color: #512929ba;
+  padding:  20px;
+  margin: 30px 0;
+ 
+}
+.a3{
+  display: flex;
+  justify-content: center;
+  align-items:center ;
+  flex-wrap: wrap;
+  margin:0 40px ;
+  /* width: 10000px; */
+}
+.abc{
+  height: 20px;
+  width: 30px;
+  margin-bottom: 10px;
+  /* outline:none; */
+  /* width: 40%; */
+
+}
+.a1{
+  display: flex;
+  margin: 0 50px;
+}
+.xyz{
+  padding:5px;
+  width: 95%;
+  margin-left: 8px;
+  margin:10px 0;
+  background-color:#535bf2 ;
+
+}
+.xyz:hover {
+  border-color: #646cff;
+  background-color: #747bff;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
